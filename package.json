@@ -1,0 +1,21 @@
+{
+  "name": "oleksii",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "i added package.json",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OleksaDudko/hw-js-frontend4-4.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OleksaDudko/hw-js-frontend4-4/issues"
+  },
+  "homepage": "https://github.com/OleksaDudko/hw-js-frontend4-4#readme"
+}
